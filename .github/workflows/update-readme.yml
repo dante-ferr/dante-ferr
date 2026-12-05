@@ -1,0 +1,25 @@
+name: Update profile README
+
+on:
+  schedule:
+    - cron: "17 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python scripts/update.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit if changed
+        run: |
+          git diff --quiet README.md && exit 0
+          git config user.name "Dante Ferreira"
+          git config user.email "87141219+dante-ferr@users.noreply.github.com"
+          git commit -m "docs: update profile README" README.md
+          git push

@@ -1,0 +1,8 @@
+{
+  "user": "dante-ferr",
+  "topic": "showcase",
+  "order": ["tm-builder", "walltag", "gnuverse", "voluta"],
+  "titles": {"tm-builder": "TM Builder", "walltag": "Walltag", "gnuverse": "GNUverse", "voluta": "Voluta"},
+  "max_projects": 6,
+  "exclude_prs_from": []
+}
