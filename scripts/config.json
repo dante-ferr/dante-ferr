@@ -1,8 +1,37 @@
 {
   "user": "dante-ferr",
   "topic": "showcase",
-  "order": ["tm-builder", "walltag", "gnuverse", "voluta"],
-  "titles": {"tm-builder": "TM Builder", "walltag": "Walltag", "gnuverse": "GNUverse", "voluta": "Voluta"},
+  "order": [
+    "tm-builder",
+    "walltag",
+    "gnuverse",
+    "voluta"
+  ],
+  "titles": {
+    "tm-builder": "TM Builder",
+    "walltag": "Walltag",
+    "gnuverse": "GNUverse",
+    "voluta": "Voluta"
+  },
   "max_projects": 6,
-  "exclude_prs_from": []
+  "exclude_prs_from": [],
+  "toolbox": {
+    "main": [
+      "python",
+      "typescript",
+      "rust",
+      "react",
+      "next_js",
+      "node_js",
+      "docker",
+      "linux"
+    ],
+    "extra": [
+      "git",
+      "arch_linux",
+      "solidity",
+      "tensorflow"
+    ],
+    "hide": []
+  }
 }

@@ -18,8 +18,9 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
       - name: Commit if changed
         run: |
-          git diff --quiet README.md && exit 0
+          git add README.md assets/tech-chart.svg
+          git diff --cached --quiet && exit 0
           git config user.name "Dante Ferreira"
           git config user.email "87141219+dante-ferr@users.noreply.github.com"
-          git commit -m "docs: update profile README" README.md
+          git commit -m "docs: update profile README"
           git push
